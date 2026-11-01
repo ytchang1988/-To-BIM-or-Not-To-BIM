@@ -227,7 +227,7 @@ section{padding:52px 0;border-top:1px solid var(--line)}
 (function(){
   const mount=document.getElementById('slideMount');
   const httpOK=location.protocol==='http:'||location.protocol==='https:';
-  const pptxUrl=new URL('how-to-play.pptx', location.href).href;
+  const pptxUrl=new URL('how-to-play.pptx?v=2', location.href).href;
   if(httpOK){
     const iframe=document.createElement('iframe');
     iframe.src='https://view.officeapps.live.com/op/embed.aspx?src='+encodeURIComponent(pptxUrl);
